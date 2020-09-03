@@ -1,2 +1,2 @@
 Welcome to the test wiki!
-[qwert](http://fghj.io)
+[qwert](fghj.io)
