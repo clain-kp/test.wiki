@@ -1,2 +1,2 @@
 Welcome to the test wiki!
-[qwert](fghj.io)
+[qwert](fghjaf adf asdf asdff as.io)
